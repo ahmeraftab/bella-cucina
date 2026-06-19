@@ -65,7 +65,7 @@ Fully mobile-first layout tested at 375 / 768 / 1280 px.
 | Language | TypeScript (strict) |
 | Styling | Tailwind CSS v4 + shadcn/ui |
 | LLM | Google Gemini 2.5 Flash via `@ai-sdk/google` |
-| Embeddings | Google `text-embedding-004` (768-dim) |
+| Embeddings | Google `gemini-embedding-001` (3072-dim) |
 | Streaming | Vercel AI SDK v6 (`ai`, `@ai-sdk/react`) |
 | RAG Store | In-memory vector store from `embeddings/knowledge.json` |
 | Animations | Framer Motion v12 |
@@ -145,7 +145,7 @@ Open [http://localhost:3000](http://localhost:3000).
 │   ├── data/
 │   │   └── restaurant.ts          # 16 knowledge chunks about Bella Cucina
 │   └── lib/
-│       ├── embeddings.ts          # Gemini text-embedding-004 wrapper
+│       ├── embeddings.ts          # Gemini gemini-embedding-001 wrapper
 │       ├── vectorStore.ts         # Loads JSON, cosine similarity search
 │       ├── rag.ts                 # RAG pipeline: embed → retrieve → prompt
 │       └── utils.ts               # shadcn cn() utility
@@ -176,7 +176,7 @@ No additional build config needed.
 User message
      │
      ▼
-Generate query embedding   (text-embedding-004, 768-dim)
+Generate query embedding   (gemini-embedding-001, 3072-dim)
      │
      ▼
 Cosine similarity search   (top-5 chunks from knowledge.json)
