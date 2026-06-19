@@ -28,7 +28,7 @@ async function main() {
     console.log(`   Processing batch ${batchNum}/${totalBatches}...`);
 
     const { embeddings } = await embedMany({
-      model: google.embedding('text-embedding-004'),
+      model: google.embedding('gemini-embedding-001'),
       values: batch,
     });
 
