@@ -32,7 +32,7 @@ Password-protected analytics dashboard with KPI cards, a query-category bar char
 
 Fully mobile-first layout tested at 375 / 768 / 1280 px.
 
-![Mobile view of the chat interface](docs/screenshots/screenshot-5-mobile.png)
+<img src="docs/screenshots/screenshot-5-mobile.png" alt="Mobile view of the chat interface" width="320">
 
 ---
 
