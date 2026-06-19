@@ -4,8 +4,6 @@ A production-ready AI customer support chatbot for **Bella Cucina**, a fictional
 
 **Live persona:** Sofia — a warm, sophisticated AI concierge who answers questions about the menu, reservations, hours, dietary accommodations, and more.
 
-**Live demo:** [bella-cucina-roan.vercel.app](https://bella-cucina-roan.vercel.app)
-
 ![Bella Cucina AI Concierge — Chat interface](docs/screenshots/screenshot-1-chat-empty.png)
 
 ---
@@ -214,3 +212,7 @@ The knowledge base is embedded once at build time via `npm run generate-embeddin
 ## Built By
 
 **Ahmer Aftab**
+
+---
+
+**Live demo:** [bella-cucina-roan.vercel.app](https://bella-cucina-roan.vercel.app)
