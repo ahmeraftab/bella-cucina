@@ -169,7 +169,7 @@ export default function AdminPage() {
                 <h2 className="font-display text-3xl font-semibold text-[#2C2C2C] tracking-wide mb-1">
                   Dashboard
                 </h2>
-                <p className="text-sm text-[#8C7B6B]">Sofia AI Concierge · Analytics Overview</p>
+                <p className="text-sm text-[#8C7B6B]">Sofia AI Concierge · Sample data for demonstration, not real analytics</p>
               </div>
 
               {/* KPI cards */}

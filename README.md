@@ -1,6 +1,6 @@
 # Bella Cucina — AI Concierge
 
-A production-ready AI customer support chatbot for **Bella Cucina**, a fictional upscale Italian restaurant in Manhattan, New York. Built as a portfolio project showcasing a full RAG (Retrieval-Augmented Generation) pipeline, streaming responses, and a polished multi-page UI.
+An AI customer support chatbot for **Bella Cucina**, a fictional upscale Italian restaurant in Manhattan, New York. Built as a portfolio demo showcasing a full RAG (Retrieval-Augmented Generation) pipeline, streaming responses, and a polished multi-page UI.
 
 **Live persona:** Sofia — a warm, sophisticated AI concierge who answers questions about the menu, reservations, hours, dietary accommodations, and more.
 
@@ -24,7 +24,7 @@ A full filterable menu page with dish cards, pricing, and dietary badge chips (V
 
 ### Admin Dashboard — `/admin`
 
-Password-protected analytics dashboard with KPI cards, a query-category bar chart, and a recent conversations table.
+Password-gated dashboard layout with KPI cards, a query-category bar chart, and a recent conversations table. **All figures are hard-coded sample data, not real analytics.**
 
 ![Admin dashboard with KPIs and chart](docs/screenshots/screenshot-4-admin.png)
 
@@ -42,7 +42,7 @@ Fully mobile-first layout tested at 375 / 768 / 1280 px.
 - **Streaming responses** — token-by-token streaming via Vercel AI SDK v6
 - **Sofia persona** — warm Italian AI concierge with a distinct voice and personality
 - **Filterable menu page** — sticky filter pills, 2-column card grid, dietary badges
-- **Admin dashboard** — password gate, KPI cards, bar chart, conversations table
+- **Admin dashboard (sample data)** — password gate, KPI cards, bar chart, conversations table
 - **Shared navigation** — header with active-link highlighting across all three pages
 - **Suggested question chips** — quick-start prompts that fade out on first send
 - **Hover-to-copy** — clipboard button on every message bubble
