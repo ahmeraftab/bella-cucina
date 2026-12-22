@@ -39,7 +39,7 @@ Fully mobile-first layout tested at 375 / 768 / 1280 px.
 ## Features
 
 - **Full RAG pipeline** — 16 restaurant knowledge chunks embedded once, retrieved at runtime via cosine similarity
-- **Streaming responses** — token-by-token streaming via Vercel AI SDK v6
+- **Streaming responses** — streamed responses via Vercel AI SDK v6
 - **Sofia persona** — warm Italian AI concierge with a distinct voice and personality
 - **Filterable menu page** — sticky filter pills, 2-column card grid, dietary badges
 - **Admin dashboard (sample data)** — password gate, KPI cards, bar chart, conversations table
@@ -188,7 +188,7 @@ Inject context into system prompt
 streamText(gemini-2.5-flash, system + context + messages)
      │
      ▼
-toUIMessageStreamResponse()  →  token-by-token to browser
+toUIMessageStreamResponse()  →  streamed to browser
 ```
 
 The knowledge base is embedded once at build time via `npm run generate-embeddings`. All retrieval happens at request time in the API route — no database required.
