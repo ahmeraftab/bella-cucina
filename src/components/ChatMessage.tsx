@@ -31,11 +31,7 @@ function useTimestampLabel(timestamp: Date | undefined): string {
   useEffect(() => {
     if (!timestamp) return;
     const age = Date.now() - timestamp.getTime();
-    if (age >= 60_000) {
-      setLabel(formatTime(timestamp));
-      return;
-    }
-    const t = setTimeout(() => setLabel(formatTime(timestamp)), 60_000 - age);
+    const t = setTimeout(() => setLabel(formatTime(timestamp)), Math.max(0, 60_000 - age));
     return () => clearTimeout(t);
   }, [timestamp]);
 

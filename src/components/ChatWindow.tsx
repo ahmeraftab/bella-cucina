@@ -218,7 +218,7 @@ const ChatWindowComponent = forwardRef<ChatWindowHandle>(function ChatWindow(_, 
                     <AlertCircle className="w-4 h-4 text-[#C4622D] flex-shrink-0 mt-0.5" />
                     <div>
                       <p className="text-[#2C2C2C] leading-relaxed">
-                        Sorry, I'm having trouble connecting right now. Please try again or call us at{' '}
+                        Sorry, I&apos;m having trouble connecting right now. Please try again or call us at{' '}
                         <span className="text-[#C4622D] font-medium">(212) 555-0184</span>.
                       </p>
                       <button
