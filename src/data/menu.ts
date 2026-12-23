@@ -21,7 +21,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'starters',
     price: 12,
     description: 'Grilled sourdough topped with vine-ripened tomatoes, fresh basil, and extra-virgin olive oil from Puglia.',
-    badges: ['vegan', 'gluten-free'],
+    badges: ['vegan'],
   },
   {
     id: 2,
